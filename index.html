@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raffi Novosel | Senior Cybersecurity Analyst &amp; Incident Response Lead</title>
+  <meta name="description" content="Raffi Novosel is a Senior Cybersecurity Analyst and Team Lead with 7+ years of experience at Booz Allen Hamilton and the U.S. Army Cyber Protection Brigade, specializing in Incident Response, SIEM Implementation, Digital Forensics, and Threat Hunting." />
+  <meta name="author" content="Raffi Novosel" />
+  <link rel="canonical" href="https://raffinovosel.com/" />
+
+  <!-- Open Graph / LinkedIn & AI Preview Metadata -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Raffi Novosel | Senior Cybersecurity Analyst &amp; Team Lead" />
+  <meta property="og:description" content="7+ years in Defensive Cyberspace Operations, Incident Response, SIEM Implementation, and Digital Forensics (Booz Allen Hamilton &amp; U.S. Army Cyber Protection Brigade)." />
+  <meta property="og:url" content="https://raffinovosel.com/" />
+  <meta property="og:image" content="https://raffinovosel.com/headshot.jpg" />
+
+  <!-- Structured Data (JSON-LD) for Google & AI Screening Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Raffi Novosel",
+    "url": "https://raffinovosel.com",
+    "image": "https://raffinovosel.com/headshot.jpg",
+    "email": "mailto:raffinovosel@gmail.com",
+    "jobTitle": "Senior Security Operations Analyst",
+    "description": "Senior Cybersecurity Analyst and Team Lead with 7+ years of experience working for Booz Allen Hamilton and the U.S. Army's Cyber Protection Brigade. Specialties in Incident Response, SIEM Implementation, Digital Forensics, and Threat Hunting.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "CA",
+      "addressCountry": "US",
+      "addressLocality": "San Francisco Bay Area"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Booz Allen Hamilton"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Joint Cyber Analysis Course (JCAC)"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of California, Santa Barbara"
+      }
+    ],
+    "knowsAbout": [
+      "Cybersecurity",
+      "Incident Response",
+      "Security Operations Center (SOC)",
+      "SIEM Implementation",
+      "Digital Forensics",
+      "Threat Hunting",
+      "Threat Intelligence",
+      "Defensive Cyberspace Operations",
+      "Cyber Threat Emulation",
+      "Data Privacy",
+      "Splunk",
+      "IBM QRadar",
+      "Carbon Black",
+      "Endgame",
+      "HBSS",
+      "ACAS",
+      "ePO",
+      "Linux Systems Analysis"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/raffinovosel"
+    ]
+  }
+  </script>
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-elevated: #111a2e;
+      --bg-card: #152038;
+      --border: #24324d;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --heading: #f8fafc;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-border: rgba(56, 189, 248, 0.35);
+      --green: #34d399;
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(52, 211, 153, 0.05), transparent 35%);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    a:hover {
+      color: #7dd3fc;
+    }
+
+    /* Navigation */
+    header.navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 32, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--heading);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4rem;
+    }
+
+    section {
+      margin-bottom: 4.5rem;
+      scroll-margin-top: 5.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 2.5rem;
+      align-items: center;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--green);
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3rem);
+      color: var(--heading);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-summary {
+      color: var(--text);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin-bottom: 1.5rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+      color: #0b1120;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--heading);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .headshot-wrap {
+      position: relative;
+    }
+
+    .headshot {
+      width: 210px;
+      height: 210px;
+      border-radius: 20px;
+      object-fit: cover;
+      border: 2px solid var(--border);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+      display: block;
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+
+    .section-header h2 {
+      font-size: 1.55rem;
+      color: var(--heading);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* Highlights Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+    }
+
+    .metric-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+    }
+
+    .metric-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 0.2rem;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Skills & Tooling */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .skill-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .skill-box h3 {
+      font-size: 1rem;
+      color: var(--heading);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--text);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+    }
+
+    .tag.highlight {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .role-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .role-card:hover {
+      border-color: #364b73;
+    }
+
+    .role-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .role-title {
+      font-size: 1.2rem;
+      color: var(--heading);
+      font-weight: 700;
+    }
+
+    .role-org {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 0.15rem;
+    }
+
+    .role-meta {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .role-intro {
+      color: var(--text);
+      margin-bottom: 0.9rem;
+      font-size: 0.96rem;
+    }
+
+    .role-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .role-list li {
+      position: relative;
+      padding-left: 1.25rem;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .role-list li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .edu-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .edu-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .edu-school {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-degree {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(135deg, var(--bg-elevated), var(--bg-card));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      font-size: 1.6rem;
+      color: var(--heading);
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-card p {
+      color: var(--text-muted);
+      max-width: 540px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .contact-card .cta-group {
+      justify-content: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 3rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      .headshot-wrap {
+        order: -1;
+      }
+
+      .headshot {
+        width: 140px;
+        height: 140px;
+      }
+
+      .metrics-grid,
+      .skills-grid,
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .role-meta {
+        text-align: left;
+      }
+
+      nav ul {
+        gap: 1rem;
+        font-size: 0.85rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      nav {
+        display: none;
+      }
+    }
+
+    /* Clean Print / Save-as-PDF Styles */
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+      }
+      header.navbar, .cta-group {
+        display: none;
+      }
+      .role-card, .skill-box, .edu-card, .metric-card, .contact-card {
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        break-inside: avoid;
+      }
+      h1, h2, h3, .role-title, .edu-school, .metric-value {
+        color: #000000 !important;
+      }
+      .hero-subtitle, .role-org, .section-tag, .edu-year, .tag.highlight {
+        color: #0369a1 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">raffi<span>.novosel</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / About Section -->
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <div class="badge">Senior Cybersecurity Analyst &amp; Team Lead</div>
+        <h1>Raffi Novosel</h1>
+        <p class="hero-subtitle">Incident Response · SIEM Implementation · Digital Forensics</p>
+        <p class="hero-summary">
+          Senior Cybersecurity Analyst and Team Lead with <strong>7+ years of experience</strong>
+          defending complex enterprise and Department of Defense networks at
+          <strong>Booz Allen Hamilton</strong> and the <strong>U.S. Army’s Cyber Protection Brigade</strong>.
+          Specialized in Computer Incident Response (CIRT/SOC), SIEM engineering, digital forensics,
+          and threat hunting against Advanced Persistent Threats (APTs).
+        </p>
+
+        <div class="meta-row">
+          <span>📍 San Francisco Bay Area, CA</span>
+          <span>🛡️ Enterprise &amp; DoD Cyber Operations</span>
+        </div>
+
+        <div class="cta-group">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/raffinovosel" target="_blank" rel="noopener noreferrer">
+            Connect on LinkedIn ↗
+          </a>
+          <a class="btn btn-secondary" href="mailto:raffinovosel@gmail.com">
+            Email Raffi
+          </a>
+        </div>
+      </div>
+
+      <div class="headshot-wrap">
+        <img
+          src="headshot.jpg"
+          alt="Headshot of Raffi Novosel, Senior Cybersecurity Analyst"
+          class="headshot"
+          width="210"
+          height="210"
+        />
+      </div>
+    </section>
+
+    <!-- Key Highlights -->
+    <section aria-label="Career Highlights">
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value">7+ Years</div>
+          <div class="metric-label">Defensive Cyberspace &amp; Enterprise SOC Operations</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Booz Allen &amp; U.S. Army</div>
+          <div class="metric-label">Cyber Protection Brigade &amp; Enterprise CIRT Leadership</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">JCAC Graduate</div>
+          <div class="metric-label">Joint Cyber Analysis Course — Cyber Common Technical Core</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies & Tooling -->
+    <section id="skills">
+      <div class="section-header">
+        <span class="section-tag">01 //</span>
+        <h2>Core Competencies &amp; Security Tooling</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Cybersecurity Domains</h3>
+          <div class="tag-list">
+            <span class="tag highlight">Incident Response (CIRT / SOC)</span>
+            <span class="tag highlight">SIEM Implementation</span>
+            <span class="tag highlight">Digital Forensics</span>
+            <span class="tag">Threat Hunting</span>
+            <span class="tag">Defensive Cyberspace Operations</span>
+            <span class="tag">Threat Intelligence (APTs)</span>
+            <span class="tag">Cyber Threat Emulation</span>
+            <span class="tag">Data Privacy</span>
+            <span class="tag">Situational Awareness</span>
+            <span class="tag">Team Leadership &amp; Mentoring</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Platforms, SIEM &amp; Analysis Tools</h3>
+          <div class="tag-list">
+            <span class="tag highlight">Splunk</span>
+            <span class="tag highlight">IBM QRadar</span>
+            <span class="tag highlight">Carbon Black</span>
+            <span class="tag">Endgame</span>
+            <span class="tag">HBSS / ACAS / ePO</span>
+            <span class="tag">DCAP Analysis</span>
+            <span class="tag">Linux Systems Analysis</span>
+            <span class="tag">Windows Endpoint Analysis</span>
+            <span class="tag">Cyber Network Operations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience">
+      <div class="section-header">
+        <span class="section-tag">02 //</span>
+        <h2>Professional Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Booz Allen Hamilton -->
+        <article class="role-card">
+          <div class="role-top">
+            <div>
+              <h3 class="role-title">Security Operations Analyst, Senior</h3>
+              <div class="role-org">Booz Allen Hamilton</div>
+            </div>
+            <div class="role-meta">
+              <div>August 2023 – Present</div>
+              <div>Augusta, GA · Enterprise</div>
+            </div>
+          </div>
+          <p class="role-intro">
+            Lead incident resolution and proactive cyber defense initiatives across complex enterprise
+            environments, operating with substantial autonomy on high-impact security challenges while
+            mentoring and supervising analysts in technical and firm competencies.
+          </p>
+          <ul class="role-list">
+            <li>Respond to and resolve complex cybersecurity incidents while implementing proactive measures to prevent recurrence.</li>
+            <li>Support Computer Incident Response Team (CIRT), Cyber Network Operations, and Security Operations Center (SOC) operations for a large, complex enterprise.</li>
+            <li>Ensure industry-accepted incident response standards and SOC operational best practices are consistently executed.</li>
+            <li>Leverage enterprise security operations tooling, including SIEM platforms and DCAP analysis, to detect, investigate, and mitigate threats.</li>
+            <li>Contribute to the development of leading-edge security principles, methodologies, and innovative operational solutions.</li>
+          </ul>
+        </article>
+
+        <!-- US Army Cyber Protection Brigade -->
+        <article class="role-card">
+          <div class="role-top">
+            <div>
+              <h3 class="role-title">Cyber Operations Specialist</h3>
+              <div class="role-org">U.S. Army Cyber Protection Brigade</div>
+            </div>
+            <div class="role-meta">
+              <div>September 2018 – July 2023</div>
+              <div>Richmond County, GA</div>
+            </div>
+          </div>
+          <ul class="role-list">
+            <li>Served in a Defensive Cyberspace Operations (DCO) role specializing in Linux systems analysis, proactive threat hunting, cyber threat emulation, and forensic analysis.</li>
+            <li>Curated defensive cyber capabilities across Linux and Windows platforms in mission sets supporting major U.S. military Combatant Commands (COCOMs).</li>
+            <li>Conducted comprehensive threat intelligence gathering and analysis targeting Advanced Persistent Threats (APTs).</li>
+            <li>Trusted with direct administration and leadership of cyber personnel executing Department of Defense cyber operations across multiple Areas of Responsibility (AORs).</li>
+            <li>Operated and administered security tooling including Splunk, IBM QRadar, Endgame, Carbon Black, and HBSS/ACAS/ePO.</li>
+          </ul>
+        </article>
+
+        <!-- University of Queensland -->
+        <article class="role-card">
+          <div class="role-top">
+            <div>
+              <h3 class="role-title">Student Doctor (Prior Medical Training)</h3>
+              <div class="role-org">The University of Queensland</div>
+            </div>
+            <div class="role-meta">
+              <div>January 2015 – July 2017</div>
+              <div>Brisbane, Australia</div>
+            </div>
+          </div>
+          <p class="role-intro">
+            Completed clinical and biomedical training prior to transitioning into Defensive Cyberspace Operations,
+            bringing disciplined analytical triage, high-pressure decision-making, and data privacy rigor to cybersecurity.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Technical Training -->
+    <section id="education">
+      <div class="section-header">
+        <span class="section-tag">03 //</span>
+        <h2>Education &amp; Technical Training</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-year">2018 · TECHNICAL TRAINING</div>
+          <div class="edu-school">Joint Cyber Analysis Course (JCAC)</div>
+          <div class="edu-degree">Cyber Common Technical Core</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-year">2008 · BACHELOR OF SCIENCE</div>
+          <div class="edu-school">University of California, Santa Barbara</div>
+          <div class="edu-degree">B.S. in Cell and Developmental Biology, Sciences</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="contact-card">
+        <h2>Let’s Connect</h2>
+        <p>
+          Open to connecting with cybersecurity leaders, recruiters, and hiring managers regarding
+          senior incident response, SOC leadership, SIEM architecture, and defensive cyber operations.
+        </p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="mailto:raffinovosel@gmail.com">raffinovosel@gmail.com</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/raffinovosel" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/raffinovosel ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Raffi Novosel · San Francisco Bay Area, CA · <a href="https://raffinovosel.com">raffinovosel.com</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>  
