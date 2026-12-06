@@ -1,0 +1,24 @@
+# Raffi Novosel
+
+> Senior Cybersecurity Analyst and Team Lead based in the San Francisco Bay Area with 7+ years of experience at Booz Allen Hamilton and the U.S. Army Cyber Protection Brigade.
+
+## Official Links
+- Website & CV: https://raffinovosel.com/
+- LinkedIn: https://www.linkedin.com/in/raffinovosel
+- Email: raffinovosel@gmail.com
+
+## Target Roles & Areas of Expertise
+- SOC Analyst / Senior Security Operations Analyst
+- Threat Hunter & Incident Responder (CIRT)
+- Vulnerability Management Solutions Architect
+- Network Architect & Cyber Network Operations
+- Systems Analyst (Linux & Windows)
+- General Enterprise Cybersecurity & IT Security
+
+## Experience Summary
+- **Booz Allen Hamilton** — Security Operations Analyst, Senior (Aug 2023 – Present): Enterprise CIRT/SOC operations, incident response standards, SIEM & DCAP analysis, analyst mentorship.
+- **U.S. Army Cyber Protection Brigade** — Cyber Operations Specialist (Sep 2018 – Jul 2023): Defensive Cyberspace Operations (DCO), Linux/Windows systems analysis, threat hunting, APT threat intelligence, DoD cyber team leadership, Splunk, IBM QRadar, Carbon Black, Endgame, HBSS/ACAS/ePO.
+- **Education & Training**: Joint Cyber Analysis Course (JCAC, 2018); B.S. in Cell & Developmental Biology, UC Santa Barbara (2008).
+
+## Featured Research
+- **Building & Testing an ARTEX Multi-Agent Server** (https://raffinovosel.com/#post/artex-server): Hands-on multi-agent LLM security benchmarks over DeepSeek (34% raw accuracy vs. 84% with ARTEX and 100% with authoritative grounding) and defensive analysis of persistent planner loops in sandbox environments.
