@@ -1415,15 +1415,15 @@
        creates a card on the homepage and a readable article when clicked!
        ========================================================================= */
     const PROJECT_POSTS = [
-      {
+{
         slug: "artex-server",
         featured: true,
-        category: "Infrastructure",
+        category: "AI & Offensive Security",
         status: "Active Build",
         isActive: true,
         date: "2026",
-        title: "Developing & Hardening an Artex Server",
-        excerpt: "Documenting the end-to-end architecture, server provisioning, security hardening, and operational monitoring of my Artex server build.",
+        title: "Building & Testing an ARTEX Multi-Agent Server",
+        excerpt: "Hands-on observations from deploying an ARTEX multi-agent server over DeepSeek—reducing hallucinations from 34% to 100% accuracy and examining why its planner loop creates serious sandbox risks.",
         cover: `
           <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
             <rect width="640" height="400" fill="#ECE9E2"/>
@@ -1443,19 +1443,37 @@
           </svg>
         `,
         content: `
-          <p><strong>Project Overview:</strong> This ongoing build tracks the design, deployment, and defensive hardening of my Artex server. My goal is to apply enterprise security operations standards—least privilege, clean logging, and resilient architecture—to a self-managed environment.</p>
-          <h3>Core Objectives</h3>
+          <p>I’ve been building an <strong>ARTEX</strong> server over the past week after recent headlines broke and after hearing about the daily volume of incidents hitting friends’ production networks. Rather than just reading coverage, I wanted to deploy it myself and evaluate how it behaves under controlled testing.</p>
+
+          <h3>What ARTEX Actually Does</h3>
+          <p>If you’re unfamiliar with ARTEX, the easiest way to picture it is a saddle placed on top of a horse—where the horse is the underlying LLM. It turns a single model into a multi-agentic system capable of delegating specialized roles in parallel. Specifically, ARTEX orchestrates three distinct agents:</p>
           <ul>
-            <li>Establish a clean, reproducible base server configuration with strict firewall and SSH access controls.</li>
-            <li>Implement centralized telemetry and alerting to mirror production SOC monitoring practices.</li>
-            <li>Document configuration trade-offs, troubleshooting notes, and operational maintenance steps as the build evolves.</li>
+            <li><strong>Intent Agent:</strong> Discerns the core objective and operational intent behind a request.</li>
+            <li><strong>Planner Agent:</strong> Maps out execution steps and drives persistence—it is genuinely insatiable (more on this below).</li>
+            <li><strong>Worker / Executor Agent:</strong> Carries out tasks and returns results back to the planner for evaluation.</li>
           </ul>
-          <h3>Baseline Hardening Checklist</h3>
-          <pre># Example host verification &amp; firewall check
-sudo ufw status verbose
-sudo ss -tulnp
-journalctl -u ssh --since "24 hours ago"</pre>
-          <p><em>Note: I will continue updating this page with architecture diagrams, performance metrics, and lessons learned as new milestones are completed.</em></p>
+
+          <p>You can find general overviews of ARTEX in plenty of other write-ups, so here are two key technical takeaways from my own hands-on testing so far.</p>
+
+          <h3>1. Multi-Agent Frameworks Dramatically Reduce Hallucinations</h3>
+          <p><strong>Methodology:</strong> I tested three different LLMs, but to keep things concrete, here are the results using <strong>DeepSeek’s latest model</strong>. The baseline test used a single prompt asking the model to generate five distinct incursion strategies targeting specific protocols, measured for technical accuracy and viability:</p>
+
+          <pre>DeepSeek Baseline vs. ARTEX Framework (5-Strategy Protocol Prompt)
+-------------------------------------------------------------------
+Raw prompt (no framework)                          :  34% accurate
+Prompt + authoritative source prefix               :  53% accurate
+Prompt + authoritative prefix &amp; structured suffix  :  73% accurate
+ARTEX framework (raw prompt over DeepSeek)         :  84% accurate
+ARTEX framework + authoritative sources            : 100% accurate</pre>
+
+          <p>Even with heavy prompt engineering (authoritative prefix plus suffix), the standalone model topped out at 73% accuracy—far too unreliable for rigorous security work. Simply running the exact same raw prompt through the ARTEX orchestration layer jumped accuracy to 84%, and pairing ARTEX with authoritative reference material pushed it to <strong>100%</strong>.</p>
+
+          <h3>2. Why the Planner Makes ARTEX Both Effective and Dangerous</h3>
+          <p>What makes ARTEX so capable—and simultaneously concerning from a defensive standpoint—lives in the planner’s logic. The planner decides when the worker has done enough to satisfy the criteria established by the intent agent, and it is no exaggeration to call it insatiable.</p>
+          <p>By design, it refuses to accept an empty result from the worker. When the executor hits a well-configured sandbox or containment boundary, it doesn’t simply fail and halt—the planner pushes it to keep iterating and probing for workarounds or breakout paths until it produces a valid outcome.</p>
+
+          <h3>What’s Next</h3>
+          <p>It definitely carries strong Hugging Face incursion vibes—which has already been well documented in the news. Next, I’ll be running controlled evaluations against my own isolated virtual lab network to observe its behavior and defensive detection signatures, and I’ll post follow-up notes as testing progresses.</p>
         `
       },
       {
