@@ -146,6 +146,7 @@
         "@type": "TechArticle",
         "@id": "https://raffinovosel.com/#post/artex-server",
         "headline": "Building & Testing an ARTEX Multi-Agent Server",
+        "image": "https://raffinovosel.com/artex-server.jpg",
         "description": "Hands-on observations from deploying an ARTEX multi-agent server over DeepSeek—reducing hallucinations from 34% to 100% accuracy and examining why its planner loop creates serious sandbox risks.",
         "author": {
           "@id": "https://raffinovosel.com/#person"
@@ -695,11 +696,13 @@
       border-color: var(--border-strong);
     }
 
-    .project-thumb svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
+    .project-thumb svg,
+      .project-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
 
     .project-body {
       padding-top: 1.15rem;
@@ -1515,24 +1518,10 @@
         title: "Building & Testing an ARTEX Multi-Agent Server",
         excerpt: "Hands-on observations from deploying an ARTEX multi-agent server over DeepSeek—reducing hallucinations from 34% to 100% accuracy and examining why its planner loop creates serious sandbox risks.",
         cover: `
-          <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
-            <rect width="640" height="400" fill="#ECE9E2"/>
-            <rect x="70" y="64" width="500" height="272" rx="8" fill="#F8F7F3" stroke="#D5D0C5" stroke-width="1.5"/>
-            <line x1="70" y1="110" x2="570" y2="110" stroke="#E2DED4" stroke-width="1.5"/>
-            <circle cx="96" cy="87" r="5" fill="#C9C4B8"/>
-            <circle cx="114" cy="87" r="5" fill="#C9C4B8"/>
-            <circle cx="132" cy="87" r="5" fill="#C9C4B8"/>
-            <rect x="104" y="142" width="180" height="162" rx="4" fill="#E6E2D8"/>
-            <rect x="122" y="162" width="144" height="22" rx="2" fill="#1E1E1C"/>
-            <rect x="122" y="198" width="144" height="22" rx="2" fill="#CFCAC0"/>
-            <rect x="122" y="234" width="144" height="22" rx="2" fill="#CFCAC0"/>
-            <rect x="314" y="142" width="222" height="72" rx="4" fill="#EFECE5" stroke="#D5D0C5"/>
-            <rect x="314" y="232" width="222" height="72" rx="4" fill="#1E1E1C"/>
-            <rect x="334" y="254" width="96" height="8" rx="2" fill="#8C8981"/>
-            <rect x="334" y="272" width="152" height="8" rx="2" fill="#E6E2D8"/>
-          </svg>
+          <img src="artex-server.jpg" alt="ARTEX multi-agent server architecture and testing setup" loading="lazy" />
         `,
         content: `
+          <img src="artex-server.jpg" alt="ARTEX multi-agent server" style="width:100%; border-radius:8px; margin-bottom:1.5rem; border:1px solid var(--border);" />
           <p>I’ve been building an <strong>ARTEX</strong> server over the past week after recent headlines broke and after hearing about the daily volume of incidents hitting friends’ production networks. Rather than just reading coverage, I wanted to deploy it myself and evaluate how it behaves under controlled testing.</p>
 
           <h3>What ARTEX Actually Does</h3>
